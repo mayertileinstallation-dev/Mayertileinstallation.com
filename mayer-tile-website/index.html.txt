@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayer Tile Installation - Knoxville's Trusted Tile Experts</title>
+    <meta name="description" content="Mayer Tile Installation - Professional tile contractor in Knoxville, TN. Kitchen backsplashes, bathroom tile, floor installation. Free estimates.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Mayer Tile Installation</h1>
+            <p>Knoxville's Trusted Tile Experts</p>
+            <div class="contact-header">
+                <span>Call: (865) XXX-XXXX</span>
+                <a href="contact.html" class="btn">Free Estimate</a>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Transform Your Home with Beautiful Tile Work</h2>
+            <p>Professional tile installation in Knoxville and East Tennessee</p>
+            <a href="contact.html" class="btn-large">Get Free Estimate</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="feature">
+                <h3>Professional Installation</h3>
+                <p>Expert craftsmanship for every tile project</p>
+            </div>
+            <div class="feature">
+                <h3>Free Consultations</h3>
+                <p>In-home estimates at no cost to you</p>
+            </div>
+            <div class="feature">
+                <h3>Local Knoxville Business</h3>
+                <p>Serving East Tennessee communities</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-preview">
+        <div class="container">
+            <h2>Our Tile Services</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <h3>Kitchen Backsplashes</h3>
+                    <p>Beautiful backsplash installation to transform your kitchen</p>
+                </div>
+                <div class="service-item">
+                    <h3>Bathroom Tile</h3>
+                    <p>Shower surrounds, floors, and custom bathroom designs</p>
+                </div>
+                <div class="service-item">
+                    <h3>Floor Tile</h3>
+                    <p>Durable and stylish tile flooring for any room</p>
+                </div>
+                <div class="service-item">
+                    <h3>Custom Design</h3>
+                    <p>Unique patterns and custom tile layouts</p>
+                </div>
+            </div>
+            <a href="services.html" class="btn">View All Services</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mayer Tile Installation. All rights reserved.</p>
+            <p>Knoxville, TN | (865) XXX-XXXX</p>
+        </div>
+    </footer>
+</body>
+</html>
